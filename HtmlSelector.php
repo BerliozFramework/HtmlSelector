@@ -110,7 +110,7 @@ class HtmlSelector
             }
         }
 
-        $contents = $response->getBody()->getContents();
+        $contents = (string)$response->getBody();
 
         return $this->query($contents, encoding: $encoding);
     }
