@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.5.0] - 2026-12-01
+
 ### Fixed
 
 - `queryFromResponse()` parses the complete HTML document even if the seekable response body has already been read.
